@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Digital Doctor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <h2>AI Digital</h2>
+                <span>Doctor</span>
+            </div>
+            <ul class="nav">
+                <li class="active" id="nav-dash">Dashboard</li>
+                <li id="nav-reports">Reports</li>
+                <li>Materials</li>
+                <li>AI Chat</li>
+            </ul>
+        </div>
+        <div class="bottom-nav">
+            <hr>
+            <li>How To Use This App</li>
+            <li>Settings</li>
+            <li>Logout</li>
+        </div>
+    </aside>
+
+    <main class="main">
+        
+        <div id="page-dashboard">
+            <div class="top-bar">
+                <h1>Dashboard</h1>
+                <a href="#" id="clearAll">clear all</a>
+            </div>
+
+            <div class="content-area">
+                <div class="cards">
+                    <div class="card red">
+                        <h3>Blood Report</h3>
+                        <p>Blood, Urine test report and more</p>
+                    </div>
+                    <div class="card green">
+                        <h3>Scan Report</h3>
+                        <p>MRI, CT, XRAY and more</p>
+                    </div>
+                    <div class="card yellow">
+                        <h3>Other Reports</h3>
+                        <p>Other Reports</p>
+                    </div>
+                    <div class="card blue">
+                        <h3>Prescription</h3>
+                        <p>Doctor prescription, Patient History</p>
+                    </div>
+                    <button class="analyze-btn">Analyze</button>
+                </div>
+
+                <div class="upload-panel" id="uploadPanel">
+                    <div class="upload-box" id="uploadBox">
+                        <p>Upload your medical reports</p>
+                        <span>Click or drag files here</span>
+                        <input type="file" id="fileInput" multiple>
+                    </div>
+                    <div class="preview-grid" id="previewGrid"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="page-reports" style="display: none;">
+            <div class="top-bar">
+                <h1>Reports</h1>
+            </div>
+            <div class="reports-grid">
+                <div class="report-card">
+                    <div class="status-icon">✔</div>
+                    <div class="report-details">
+                        <h4>Blood Test Report</h4>
+                        <p>Documents Analyzed Successfully!</p>
+                        <a href="#">View details</a>
+                    </div>
+                    <div class="category-icon blood"></div>
+                </div>
+                <div class="report-card">
+                    <div class="status-icon">✔</div>
+                    <div class="report-details">
+                        <h4>MRI, CT, XRAY Report</h4>
+                        <p>Documents Analyzed Successfully!</p>
+                        <a href="#">View details</a>
+                    </div>
+                    <div class="category-icon scan"></div>
+                </div>
+                <div class="report-card">
+                    <div class="status-icon">✔</div>
+                    <div class="report-details">
+                        <h4>Prescription History</h4>
+                        <p>Documents Analyzed Successfully!</p>
+                        <a href="#">View details</a>
+                    </div>
+                    <div class="category-icon rx"></div>
+                </div>
+                <div class="report-card">
+                    <div class="status-icon">✔</div>
+                    <div class="report-details">
+                        <h4>Other Test Report</h4>
+                        <p>Documents Analyzed Successfully!</p>
+                        <a href="#">View details</a>
+                    </div>
+                    <div class="category-icon other"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

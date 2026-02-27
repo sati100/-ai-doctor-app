@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #fcfcfd;
+  color: #1f2937;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  padding: 40px 32px;
+  border-right: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo h2 { font-size: 20px; font-weight: 700; }
+.logo span { color: #e63946; font-size: 20px; font-weight: 700; }
+
+.nav { list-style: none; margin-top: 50px; }
+.nav li {
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #6b7280;
+  transition: 0.3s;
+}
+
+.nav li.active {
+  background: #4f7df3;
+  color: white;
+}
+
+.bottom-nav hr { margin: 20px 0; border: none; height: 1px; background: #eee; }
+.bottom-nav li { list-style: none; margin-bottom: 14px; font-size: 14px; cursor: pointer; color: #6b7280; }
+
+/* MAIN */
+.main { flex: 1; padding: 60px 80px; }
+.top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; }
+.top-bar h1 { font-size: 28px; font-weight: 700; }
+.top-bar a { font-size: 13px; color: #9ca3af; text-decoration: none; }
+
+/* DASHBOARD CONTENT */
+.content-area { display: flex; gap: 60px; }
+.cards { display: grid; grid-template-columns: repeat(2, 240px); gap: 30px; }
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+  transition: 0.3s;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid #f8f9fa;
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+.card h3 { font-size: 16px; margin-bottom: 8px; }
+.card p { font-size: 13px; color: #9ca3af; line-height: 1.4; }
+
+.analyze-btn {
+  grid-column: span 2;
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 50px;
+  border: 2px solid #1f2937;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.analyze-btn:hover { background: #1f2937; color: white; }
+
+/* UPLOAD SECTION */
+.upload-panel { 
+    width: 350px; 
+    opacity: 0; 
+    transform: translateX(20px); 
+    transition: 0.4s; 
+    pointer-events: none;
+    /* DNA / Medical Graphic Background */
+    background-image: url("images/your-image.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;   /* 🔥 Makes it fully scale */
+}
+.upload-panel.active { opacity: 1; transform: translateX(0); pointer-events: auto; }
+
+.upload-box {
+  border: 2px dashed #e5e7eb;
+  padding: 50px 20px;
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.upload-box p { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.upload-box span { font-size: 12px; color: #4f7df3; font-weight: 500; }
+#fileInput { display: none; }
+
+/* PREVIEW ITEMS */
+.preview-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  gap: 12px;
+}
+.preview-item::before { content: "PDF"; font-size: 9px; font-weight: 700; color: white; background: #ff4d4f; padding: 4px 6px; border-radius: 4px; }
+
+.delete-file {
+    cursor: pointer;
+    color: #9ca3af;
+    font-size: 14px;
+    padding: 5px;
+    transition: 0.2s;
+}
+.delete-file:hover { color: #ff4d4f; }
+
+/* REPORTS PAGE STYLES */
+.reports-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.report-card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.status-icon {
+    width: 35px;
+    height: 35px;
+    background: #e6f7ed;
+    color: #22c55e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.report-details h4 { font-size: 16px; margin-bottom: 4px; }
+.report-details p { font-size: 12px; color: #9ca3af; margin-bottom: 8px; }
+.report-details a { font-size: 12px; color: #4f7df3; text-decoration: none; font-weight: 600; }
